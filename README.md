@@ -1,15 +1,5 @@
 # Code for "Efficient Re-ranking with Cross-encoders via Early Exit"
 
-
-<p align="center">
-    <a href="https://dl.acm.org/doi/10.1145/3726302.3729962"><img src="https://badgen.net/static/paper/SIGIR 2025/green" /></a>
-</p>
-
-
-This repository contains the code and materials for our work presented at the 48th International ACM SIGIR Conference 
-on Research and Development in Information Retrieval (SIGIR '25), titled "Efficient Re-ranking with Cross-encoders via 
-Early Exit".
-
 ## Environment
 
 All the experiments were conducted using a docker container built in the following way:
